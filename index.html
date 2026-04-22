@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alterar text</title>
+    <link rel="shortcut icon" href="/logo.png" type="image/x-icon">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    
+</head>
+<body class="bg-black/90">
+
+    <main class="card">
+
+        <section class="container flex flex-col mx-auto w-[600px] mt-60 py-10 text-center border-2 border-white backdrop-blur-md bg-black/40 rounded-md shadow">
+            <h1 class="text-red-500 font-bold text-3xl">Desafio 2: Alterar texto</h1>
+        
+            <p class="mt-5 text-blue-600">Digite uma mensagem para atualizar o texto da caixa em tempo real.</p>
+
+            <div class="container mt-5 space-y-5 flex flex-col justify-center mx-auto text-white">
+                <label class="text-xl font-bold" for="textoInput">Sua mensagem:</label>
+                <input class="w-64 border rounded-lg mx-auto px-2 py-3" oninput="trocarTexto()" 
+                type="text" id="textoInput" placeholder="Digite uma mensagem">
+            </div>
+
+            <div class="mt-5 text-white" id="textoPreview">Seu texto aparece aqui.</div>
+
+            <span class="text-white mt-5" id="charCount">Caracteres: 0</span>
+        </section>
+    </main>
+
+    <script src="/tailwind.config.js"></script>
+    <script src="/script.js"></script>
+</body>
+</html>
